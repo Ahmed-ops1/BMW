@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ahmed Mansour</title>
+<meta name="claude:search" content="Portfolio intro and 3D car explorer. It opens with an Arabic study prayer, introduces Ahmed Mansour as a cyber security analyst and web developer, then shows BMW models whose simplified 3D parts can be exploded, rotated and tapped to see names.">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800&family=Amiri:wght@700&family=Sora:wght@300;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#f4f6fa;--card:#fff;--line:#d9e0ea;--ink:#111827;--mute:#5b6779;--blue:#1a6fe0}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font-family:Cairo,sans-serif;min-height:100vh;overflow-x:hidden}
+button{font:inherit;color:inherit;cursor:pointer;border:1px solid var(--line);background:var(--card);border-radius:999px;padding:8px 18px}
+button.pri{background:var(--blue);border-color:var(--blue);color:#fff;font-weight:800}
+button.on{border-color:var(--blue);color:var(--blue)}
+.en{font-family:Sora,sans-serif;direction:ltr;unicode-bidi:isolate}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01s!important;animation-delay:0s!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+.screen{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:24px;gap:22px;background:radial-gradient(circle at 50% 35%,#ffffff,#e6edf7 75%);z-index:10;transition:opacity .9s,visibility .9s}
+.screen.off{opacity:0;visibility:hidden}
+.dua{font-family:Amiri,serif;font-size:clamp(24px,5.5vw,44px);line-height:2;max-width:820px;animation:up 1.4s both}
+.dua:nth-of-type(2){animation-delay:.9s;color:#1d4f9c}.dua:nth-of-type(3){animation-delay:1.8s;font-size:clamp(19px,3.8vw,28px);color:var(--mute)}
+.screen button{animation:up 1s 2.4s both}
+@keyframes up{from{opacity:0;transform:translateY(24px);filter:blur(8px)}to{opacity:1;transform:none;filter:none}}
+#s2 h1{font-size:clamp(34px,10.5vw,100px);font-weight:800;letter-spacing:-.02em;line-height:1.15}
+#s2 h1 .word{display:inline-block;white-space:nowrap}
+#s2 h1 .word span{display:inline-block;opacity:0}
+#s2.go h1 .word span{animation:up .8s both}
+#s2 .role,#s2 .rule,#s2 button{opacity:0;animation:none}
+#s2.go .role{animation:up 1s both}
+#s2 .role{font-size:clamp(15px,4vw,26px);letter-spacing:.18em;text-transform:uppercase;font-weight:300}
+#s2.go .rule{animation:grow 1s 1.3s both}
+.rule{height:3px;width:220px;background:linear-gradient(90deg,#6cc0ff,#2f5bff,#e23b4e)}
+@keyframes grow{from{width:0;opacity:0}to{width:220px;opacity:1}}
+#s2.go button{animation:up 1s 3.2s both}
+</style>
+<section class="screen" id="s1">
+  <p class="dua">﴿ رَبِّ اشْرَحْ لِي صَدْرِي ۝ وَيَسِّرْ لِي أَمْرِي ﴾</p>
+  <p class="dua">اللَّهُمَّ لَا سَهْلَ إِلَّا مَا جَعَلْتَهُ سَهْلًا، وَأَنْتَ تَجْعَلُ الْحَزْنَ إِذَا شِئْتَ سَهْلًا</p>
+  <p class="dua">اللهم وفّقنا في دراستنا، وافتح علينا فتوح العارفين، وارزقنا النجاح والتوفيق</p>
+  <button class="pri" id="b1">آمين — ادخل</button>
+</section>
+<section class="screen off" id="s2">
+  <h1 class="en" id="name" aria-label="Ahmed Mansour"></h1>
+  <div class="rule"></div>
+  <p class="en role" style="animation-delay:1.7s">Cyber Security Analyst</p>
+  <p class="en role" style="animation-delay:2.3s;color:#1a6fe0">Web Developer</p>
+  <button class="pri" id="b2">ادخل المعرض</button>
+</section>
+
+<style>
+header{display:flex;justify-content:space-between;align-items:center;padding:16px 20px;border-bottom:1px solid var(--line);gap:12px;flex-wrap:wrap}
+header b{font-weight:800;font-size:18px}
+main{max-width:1100px;margin:auto;padding:20px}
+h2{font-size:clamp(22px,5vw,34px);font-weight:800}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0 18px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:14px}
+.car{border-radius:16px;padding:14px;text-align:start;transition:transform .25s,border-color .25s}
+.car{box-shadow:0 4px 18px #1b2b4a14}
+.car:hover{transform:translateY(-4px);border-color:var(--blue)}
+.car svg{width:100%;height:auto;display:block}
+.car strong{display:block;font-size:18px}.car small{color:var(--mute)}
+.car img{width:100%;aspect-ratio:480/285;object-fit:cover;border-radius:10px;display:block}
+.car em{color:var(--blue);font-style:normal;font-weight:800}
+footer{color:var(--mute);font-size:12px;text-align:center;padding:30px 20px}
+</style>
+<header><b class="en">Ahmed Mansour</b><button id="again">الدعاء</button></header>
+<main>
+  <h2>معرض عربيات BMW</h2>
+  <p style="color:var(--mute)">اختار عربية بمجسمها 3D، فكّكها، واعرف كل قطعة فيها.</p>
+  <div class="filters" id="filters"></div>
+  <div class="grid" id="grid"></div>
+</main>
+<footer>مشروع شخصي تعليمي غير تجاري، غير تابع لشركة BMW. المجسمات من فنانين مستقلين على Sketchfab برخصة CC BY 4.0 حسب أصحابها، ومعدّلة (اتبسطت واتقسمت لقطع). اسم صاحب كل مجسم ظاهر تحته.</footer>
+
+<style>
+#view{position:fixed;inset:0;z-index:5;background:radial-gradient(ellipse at 50% 45%,#ffffff 0,#eef2f8 45%,#d5dde9);display:none}
+#view.on{display:block}
+#gl{position:absolute;inset:0;width:100%;height:100%;touch-action:none;cursor:grab}
+.bar{position:absolute;left:0;right:0;display:flex;gap:8px;padding:12px;align-items:center;pointer-events:none}
+.bar>*{pointer-events:auto}
+#top{top:0;justify-content:space-between}
+#top h3{font-size:16px;pointer-events:none;text-align:center}
+#top button{white-space:nowrap;padding:6px 12px;font-size:14px}
+#bottom{bottom:0;flex-direction:column;pointer-events:none}
+#bottom .row{display:flex;gap:8px;max-width:100%;overflow-x:auto;pointer-events:auto;padding:2px}
+.row.wrap{flex-wrap:wrap;justify-content:center}
+#bottom .row button{white-space:nowrap;flex:none;font-size:14px;padding:6px 14px}
+.sw{width:30px;height:30px;padding:0;flex:none;border:2px solid #b8c2d1}
+#info{position:absolute;top:66px;right:12px;left:12px;margin:auto;max-width:360px;background:#ffffffee;border:1px solid var(--blue);border-radius:14px;padding:10px 14px;text-align:center;display:none;pointer-events:none}
+#info b{display:block;font-size:20px}#info p{color:var(--mute);font-size:13px}
+#tag{position:absolute;pointer-events:none;width:14px;height:14px;margin:-7px;border:3px solid var(--blue);border-radius:50%;box-shadow:0 0 0 5px #2f8cff99;display:none}
+</style>
+<div id="view" role="dialog" aria-label="3D">
+  <canvas id="gl"></canvas><div id="load" style="display:none;position:absolute;top:45%;width:100%;text-align:center">بنحمّل المجسم الحقيقي…</div><div id="tag"></div>
+  <div class="bar" id="top"><button id="back">رجوع</button><h3 class="en" id="title"></h3><button id="reset">إعادة الكاميرا</button></div>
+  <div id="info"><b></b><span class="en"></span><p></p></div>
+  <div class="bar" id="bottom">
+    <div class="row" id="parts"></div>
+    <div class="row wrap">
+      <button class="pri" id="boom">فكّك العربية</button>
+      <button id="inside">فرش الصالون</button>
+      <button id="sit">اقعد جوه العربية</button>
+      <button id="mech">المحرك والميكانيكا</button>
+      <span id="colors" style="display:flex;gap:6px"></span>
+    </div>
+    <small id="credit" style="color:var(--mute);text-align:center;pointer-events:auto;font-size:11px">مجسم: <a href="https://sketchfab.com/3d-models/bmw-m4-competition-m-package-5c0a2dafb1ad408d9fc9eeef9aee531b" style="color:inherit">BMW M4 Competition M Package</a> — SRT Performance، رخصة <a href="https://creativecommons.org/licenses/by/4.0/" style="color:inherit">CC BY 4.0</a>، معدّل (اتقسم لقطع)</small>
+    <small style="color:var(--mute);text-align:center">اسحب للدوران · صباعين أو العجلة للزووم والتحريك · دوس على أي قطعة</small>
+  </div>
+</div>
+
+<script>
+"use strict";
+const $=s=>document.querySelector(s);
+/* ---------- intro ---------- */
+let ci=0;['Ahmed','Mansour'].forEach((word,w)=>{if(w)$('#name').append(' ');const ws=document.createElement('span');ws.className='word';ws.setAttribute('aria-hidden','true');
+  for(const ch of word){const s=document.createElement('span');s.textContent=ch;s.style.animationDelay=(ci++*.09)+'s';ws.append(s)}$('#name').append(ws)});
+$('#b1').onclick=()=>{$('#s1').classList.add('off');$('#s2').classList.remove('off');$('#s2').classList.add('go')};
+$('#b2').onclick=()=>$('#s2').classList.add('off');
+$('#again').onclick=()=>{$('#s2').classList.remove('go');$('#s2').classList.add('off');$('#s1').classList.remove('off');scrollTo(0,0)};
+
+/* ---------- cars ---------- */
+const ENG={i4:'4 سلندر',i6:'6 سلندر خطي',v8:'V8',v10:'V10',ev:'كهربا / هايبرد'};
+const TYPES={all:'الكل',sedan:'سيدان',coupe:'كوبيه',suv:'SUV',m:'M',ev:'كهربا'};
+const CARS=[{"id": "m4", "n": "M4 Competition", "t": "coupe", "e": "i6", "L": 4.79, "credit": ""}, {"id": "g80", "n": "M3 Competition (G80)", "t": "sedan", "e": "i6", "L": 4.79, "credit": "DisneyCars, CC BY 4.0, https://sketchfab.com/3d-models/2021-bmw-m3-competition-g80-a9027a26b7ee4da4b564d939b6c27559"}, {"id": "g82", "n": "M4 Competition (G82) 2021", "t": "coupe", "e": "i6", "L": 4.79, "credit": "Casacade Models, CC BY 4.0, https://sketchfab.com/3d-models/bmw-g80-m4-competition-7467017641b24a1782f23424116159a2"}, {"id": "g87", "n": "M2 (G87)", "t": "coupe", "e": "i6", "L": 4.58, "credit": "Black Snow, CC BY 4.0, https://sketchfab.com/3d-models/bmw-m2-g87-free-125412579b244790b27b2a7839527c6e"}, {"id": "f90", "n": "M5 (F90)", "t": "sedan", "e": "v8", "L": 4.97, "credit": "Res1n, CC BY 4.0, https://sketchfab.com/3d-models/2018-bmw-m5-f90-5478e978bd634337adc8e3dc413fbfa3"}, {"id": "m8", "n": "M8 Competition", "t": "coupe", "e": "v8", "L": 4.87, "credit": "シRuletăシ, CC BY 4.0, https://sketchfab.com/3d-models/bmw-m8-competition-ad28ea48399e496dae4a40ad299e72ce"}, {"id": "g05", "n": "X5 M (G05)", "t": "suv", "e": "v8", "L": 4.92, "credit": "Mona x Supercars, CC BY 4.0, https://sketchfab.com/3d-models/bmw-x5-m-g05-4abeaa4dfee24ae5a49e12b624882e1b"}, {"id": "f96", "n": "X6 M (G06)", "t": "coupesuv", "e": "v8", "L": 4.94, "credit": "Mona x Supercars, CC BY 4.0, https://sketchfab.com/3d-models/bmw-x6-m-g06-9a1778479324447e881fef98c675ac58"}, {"id": "xm", "n": "XM (G09)", "t": "suv", "e": "v8", "L": 5.11, "credit": "Mona x Supercars, CC BY 4.0, https://sketchfab.com/3d-models/bmw-xm-e307c3f1df9d40afafbb36f6f69c28d1"}, {"id": "g20", "n": "M340i (G20)", "t": "sedan", "e": "i6", "L": 4.71, "credit": "VTDAT23, CC BY 4.0, https://sketchfab.com/3d-models/bmw-m340i-modified-d2ab9d4eb0f540699ee404112dc822f5"}, {"id": "g30", "n": "5 Series (G30)", "t": "sedan", "e": "i4", "L": 4.96, "credit": "Mona x Supercars, CC BY 4.0, https://sketchfab.com/3d-models/bmw-5-series-sedan-g30-lci-c2910a4e0d154f2ebdc41e6265eaaac3"}, {"id": "g11", "n": "7 Series (G11)", "t": "sedan", "e": "i6", "L": 5.1, "credit": "Sloftm_Carz, CC BY 4.0, https://sketchfab.com/3d-models/bmw-7-series-m-short-c48115d498d24126a0c9215bd6602071"}, {"id": "f22", "n": "M235i (F22)", "t": "coupe", "e": "i6", "L": 4.45, "credit": "DisneyCars, CC BY 4.0, https://sketchfab.com/3d-models/2016-bmw-m235i-f87-5abbc3bb38044837852393ede3f0636f"}, {"id": "f20", "n": "M140i (F20)", "t": "hatch", "e": "i6", "L": 4.32, "credit": "Ddiaz Design, CC BY 4.0, https://sketchfab.com/3d-models/2018-bmw-m140i-24f09cc46773424fb2a3922427f1c37d"}, {"id": "f40", "n": "M135i (F40)", "t": "hatch", "e": "i4", "L": 4.32, "credit": "Nieve5677, CC BY 4.0, https://sketchfab.com/3d-models/bmw-m135i-f40-2020-251a944d5b5c4fdb967e09c79b2001c4"}, {"id": "f31", "n": "3 Series Touring (F31)", "t": "wagon", "e": "i4", "L": 4.62, "credit": "DisneyCars, CC BY 4.0, https://sketchfab.com/3d-models/2014-bmw-3-series-f31-71746440f98d48ca9ea41ceeaa3504c7"}, {"id": "g01lci", "n": "X3 M40i (G01)", "t": "suv", "e": "i6", "L": 4.71, "credit": "007, CC BY 4.0, https://sketchfab.com/3d-models/2024-bmw-x3-m40i-e8ed970ecc75468ebc0e2f34c42d9648"}, {"id": "g29", "n": "Z4 M40i (G29)", "t": "roadster", "e": "i6", "L": 4.32, "credit": "007, CC BY 4.0, https://sketchfab.com/3d-models/2019-bmw-z4-m40i-2c0efdb85b854a03ad8bfdc91698bcb1"}, {"id": "e89", "n": "Z4 sDrive35is (E89)", "t": "roadster", "e": "i6", "L": 4.24, "credit": "Mona x Supercars, CC BY 4.0, https://sketchfab.com/3d-models/bmw-z4-sdrive35is-e89-a832592a8ea941acacd70f4a8bfb451a"}, {"id": "e60", "n": "M5 (E60)", "t": "sedan", "e": "v10", "L": 4.86, "credit": "Mona x Supercars, CC BY 4.0, https://sketchfab.com/3d-models/bmw-m5-e60-02b103c91e0947cb940a769851e69dd6"}, {"id": "e63", "n": "M6 (E63)", "t": "coupe", "e": "v10", "L": 4.82, "credit": "Mona x Supercars, CC BY 4.0, https://sketchfab.com/3d-models/bmw-m6-e63-af2c44c1a844442ab66b7512aa791b4e"}, {"id": "f06gc", "n": "M6 Gran Coupé (F06)", "t": "sedan", "e": "v8", "L": 5.0, "credit": "Black Snow, CC BY 4.0, https://sketchfab.com/3d-models/bmw-m6-gran-coupe-f132152d91dd41bda8ae806ad6e4a5d2"}, {"id": "g26e", "n": "i4 (G26)", "t": "sedan", "e": "ev", "L": 4.78, "credit": "tonielpro520, CC BY 4.0, https://sketchfab.com/3d-models/2022-bmw-i4-1f23525ab55746899e3645e3352981c2"}, {"id": "i20", "n": "iX", "t": "suv", "e": "ev", "L": 4.95, "credit": "DisneyCars, CC BY 4.0, https://sketchfab.com/3d-models/2024-bmw-ix-b277d6b6109845ffb3cc5de325e71948"}, {"id": "i12", "n": "i8", "t": "coupe", "e": "ev", "L": 4.69, "credit": "salza, CC BY 4.0, https://sketchfab.com/3d-models/bmw-i8-c884666736f049c296044992107e12a7"}];
+const lerp=(a,b,t)=>a+(b-a)*t, clamp=(v,a=0,b=1)=>Math.max(a,Math.min(b,v));
+let filter='all';
+function grid(){
+  $('#grid').innerHTML='';
+  CARS.filter(c=>filter==='all'||(filter==='m'?/(^| )(M\d|X\d M|XM)/.test(c.n):filter==='ev'?c.e==='ev':filter==='suv'?c.t.includes('suv'):filter==='sedan'?c.t==='sedan'||c.t==='wagon':filter==='coupe'?c.t==='coupe'||c.t==='roadster':c.t===filter)).forEach(c=>{
+    const b=document.createElement('button');b.className='car';
+    b.innerHTML=`<img loading="lazy" src="t/${c.id}.jpg" alt=""><strong class="en">BMW ${c.n}</strong><small>${ENG[c.e]}</small>`;
+    b.onclick=()=>openCar(c);$('#grid').append(b)});
+  $('#filters').innerHTML='';
+  for(const[k,v]of Object.entries(TYPES)){const b=document.createElement('button');b.textContent=v;if(k===filter)b.className='on';b.onclick=()=>{filter=k;grid()};$('#filters').append(b)}
+}
+grid();
+
+/* ---------- geometry ---------- */
+let parts=[];
+const sub=(a,b)=>[a[0]-b[0],a[1]-b[1],a[2]-b[2]];
+const cross=(a,b)=>[a[1]*b[2]-a[2]*b[1],a[2]*b[0]-a[0]*b[2],a[0]*b[1]-a[1]*b[0]];
+const norm=a=>{const l=Math.hypot(...a)||1;return[a[0]/l,a[1]/l,a[2]/l]};
+const hex=h=>[1,3,5].map(i=>parseInt(h.slice(i,i+2),16)/255);
+let paint=hex('#1b4c9e');
+const METAL=[.62,.65,.7];
+
+/* ---------- real models ---------- */
+let textures=[],data=null;const cache={};
+const script=src=>new Promise((res,rej)=>{const sc=document.createElement('script');sc.src=src;sc.onload=res;sc.onerror=()=>{sc.remove();rej()};document.head.append(sc)});
+const image=src=>new Promise((res,rej)=>{const im=new Image();im.onload=()=>res(im);im.onerror=rej;im.src=src});
+async function loadReal(c){
+  let d=cache[c.id];
+  if(!d){await script(c.id==='m4'?'m4.js':'c/'+c.id+'.js');d=c.id==='m4'?window.M4:window.CAR3D[c.id];
+    const raw=atob(d.bin),u=new Uint8Array(raw.length);for(let i=0;i<raw.length;i++)u[i]=raw.charCodeAt(i);d.buf=u.buffer;d.bin=null;
+    d.imgs=await Promise.all(d.tex.map(image));cache[c.id]=d}
+  if(car!==c)return false;
+  data=d;textures.forEach(t=>gl.deleteTexture(t));
+  textures=d.imgs.map(im=>{const t=gl.createTexture();gl.bindTexture(gl.TEXTURE_2D,t);gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA,gl.RGBA,gl.UNSIGNED_BYTE,im);
+    if(!(im.width&im.width-1)&&!(im.height&im.height-1)){gl.generateMipmap(gl.TEXTURE_2D);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MIN_FILTER,gl.LINEAR_MIPMAP_LINEAR)}else{gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MIN_FILTER,gl.LINEAR);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_S,gl.CLAMP_TO_EDGE);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_T,gl.CLAMP_TO_EDGE)}return t});
+  return true;
+}
+function build(){
+  parts=[];const B=data.buf;
+  for(const q of data.parts){let total=0;q.c.forEach(c=>total+=c.ni);const d=new Float32Array(total*12),groups=[];let o=0;
+    let lo=[9,9,9],hi=[-9,-9,-9];
+    for(const c of q.c){const P=new Int16Array(B,c.p,c.nv*3),N=new Int8Array(B,c.n,c.nv*3),T=new Int16Array(B,c.u,c.nv*2),I=new Uint16Array(B,c.i,c.ni),col=c.m===1?paint:c.c;
+      groups.push({start:o/12,count:c.ni,tex:c.t,glass:c.m===5});
+      for(const i of I){for(let j=0;j<3;j++){const x=P[i*3+j]/8000;d[o+j]=x;if(x<lo[j])lo[j]=x;if(x>hi[j])hi[j]=x;d[o+3+j]=N[i*3+j]/127;d[o+6+j]=col[j]}
+        d[o+9]=c.m===5?.4:c.m;d[o+10]=T[i*2]/data.uvs;d[o+11]=T[i*2+1]/data.uvs;o+=12}}
+    parts.push({group:q.g,ar:q.ar,en:q.en,desc:q.desc,off:q.off,d,groups,glass:q.g==='glass',center:lo.map((v,j)=>(v+hi[j])/2),size:Math.hypot(...sub(hi,lo))});
+  }
+}
+
+/* ---------- WebGL ---------- */
+const cv=$('#gl'),gl=cv.getContext('webgl',{antialias:true});
+let prog,U={},car,ex=0,target=0,sel=null,group=null,cam,goal;
+if(gl){
+  const sh=(t,src)=>{const o=gl.createShader(t);gl.shaderSource(o,src);gl.compileShader(o);if(!gl.getShaderParameter(o,gl.COMPILE_STATUS))console.error(gl.getShaderInfoLog(o));return o};
+  prog=gl.createProgram();
+  gl.attachShader(prog,sh(gl.VERTEX_SHADER,`attribute vec3 p,n,c;attribute float mt;attribute vec2 uv;varying vec2 T;uniform mat4 m;uniform vec3 o;varying vec3 N,C,W,L;varying float M;void main(){T=uv;L=p;W=p+o;N=n;C=c;M=mt;gl_Position=m*vec4(W,1.);}`));
+  gl.attachShader(prog,sh(gl.FRAGMENT_SHADER,`precision mediump float;varying vec3 N,C,W,L;varying float M;uniform vec3 eye;uniform vec2 floorR;uniform float al,hl,useTex,lift;uniform sampler2D tex;varying vec2 T;
+  // photo studio: ceiling softbox, side strips, bright horizon, dark floor
+  vec3 studio(vec3 r){float y=r.y,a=atan(r.z,r.x);
+   vec3 e=mix(vec3(.02,.025,.032),vec3(.22,.26,.34),smoothstep(-.25,.02,y));e=mix(e,vec3(.07,.09,.14),smoothstep(.06,.5,y));
+   e+=vec3(1.)*exp(-pow((y-.09)/.06,2.))*.55;e+=vec3(1.1,1.12,1.18)*smoothstep(.55,.62,y)*(1.-smoothstep(.86,.93,y));
+   e+=vec3(.9)*smoothstep(.16,.2,y)*(1.-smoothstep(.42,.46,y))*pow(max(0.,cos(a*3.+.6)),14.);return e;}
+  void main(){
+   if(floorR.x>0.){vec2 q=W.xz/floorR;float d=length(q*q*q);gl_FragColor=vec4(0.,0.,0.,.34*(1.-smoothstep(.25,1.5,d)));return;}
+   vec3 n=normalize(N),v=normalize(eye-W);if(dot(n,v)<0.)n=-n;vec3 r=reflect(-v,n),l=normalize(vec3(.35,.85,.45));
+   float d=max(dot(n,l),0.),nv=max(dot(n,v),0.),fr=pow(1.-nv,5.),sp=max(dot(n,normalize(l+v)),0.);
+   float ao=mix(.45,1.,smoothstep(.1,.75,L.y));vec3 col,K=C;if(useTex>.5){vec4 t=texture2D(tex,T);if(t.a<.35)discard;K*=t.rgb;}
+   if(al<.9){col=C*.08+studio(r)*(.25+.75*fr);gl_FragColor=vec4(col+hl*vec3(.1,.4,.6),clamp(al+fr*.5+hl*.3,0.,1.));return;}
+   if(M>2.5)col=K;
+   else if(M>1.5)col=K*(studio(r)*1.15+.12+.25*d)+pow(sp,90.)*.8;
+   else if(M>.9){col=K*K*(.22+.95*d+.25*n.y)+K*.08;col*=ao;col+=studio(r)*(.07+.8*fr)+pow(sp,220.)*1.2+K*pow(sp,14.)*.25;}
+   else if(M>.2)col=K*(.3+.7*d+.15*n.y)*ao+studio(r)*.06+pow(sp,30.)*.12;
+   else col=K*(.5+.8*d)+studio(r)*.025+pow(sp,12.)*.05;
+   if(al>.9)col+=lift*(K*1.3+vec3(.05,.055,.065))*(.55+.45*abs(n.y));
+   col=mix(col,vec3(.2,.75,1.),hl*.65);
+   gl_FragColor=vec4(col/(1.+col*.12)*1.08,1.);}`));
+  gl.linkProgram(prog);gl.useProgram(prog);
+  for(const k of['m','o','eye','al','hl','floorR','useTex','lift'])U[k]=gl.getUniformLocation(prog,k);
+  for(const k of['p','n','c','mt','uv']){U[k]=gl.getAttribLocation(prog,k);gl.enableVertexAttribArray(U[k])}
+}
+const bind=()=>[['p',3,0],['n',3,12],['c',3,24],['mt',1,36],['uv',2,40]].forEach(([a,k,o])=>gl.vertexAttribPointer(U[a],k,gl.FLOAT,false,48,o));
+let floorBuf;
+function floor(){ // soft contact shadow
+  if(!floorBuf){floorBuf=gl.createBuffer();const v=[];for(const[x,z]of[[-1,-1],[1,-1],[1,1],[-1,-1],[1,1],[-1,1]])v.push(x*5,0,z*3,0,1,0,0,0,0,0,0,0);gl.bindBuffer(gl.ARRAY_BUFFER,floorBuf);gl.bufferData(gl.ARRAY_BUFFER,new Float32Array(v),gl.STATIC_DRAW)}
+  gl.bindBuffer(gl.ARRAY_BUFFER,floorBuf);bind();gl.uniform3fv(U.o,[0,0,0]);gl.uniform1f(U.useTex,0);gl.uniform2f(U.floorR,car.L*.62,1.4);gl.uniform1f(U.al,1);gl.uniform1f(U.hl,0);gl.depthMask(false);gl.drawArrays(gl.TRIANGLES,0,6);gl.depthMask(true);gl.uniform2f(U.floorR,0,0)}
+const upload=()=>parts.forEach(p=>{p.buf=gl.createBuffer();gl.bindBuffer(gl.ARRAY_BUFFER,p.buf);gl.bufferData(gl.ARRAY_BUFFER,p.d,gl.STATIC_DRAW)});
+const free=()=>parts.forEach(p=>p.buf&&gl.deleteBuffer(p.buf));
+function camera(){
+  const{yaw,pitch,dist,t}=cam;
+  if(cam.fp){const z=[Math.cos(pitch)*Math.cos(yaw),Math.sin(pitch),Math.cos(pitch)*Math.sin(yaw)],x=norm(cross([0,1,0],z));return{eye:cam.fp,x,y:cross(z,x),z,tan:Math.tan(cam.fov/2)}}
+  const eye=[t[0]+dist*Math.cos(pitch)*Math.cos(yaw),t[1]+dist*Math.sin(pitch),t[2]+dist*Math.cos(pitch)*Math.sin(yaw)];
+  const z=norm(sub(eye,t)),x=norm(cross([0,1,0],z)),y=cross(z,x);return{eye,x,y,z,tan:Math.tan(.36)};
+}
+function matrix(k){
+  const d=(a,b)=>a[0]*b[0]+a[1]*b[1]+a[2]*b[2],asp=cv.width/cv.height,fy=1/k.tan,n=.05,f=100,A=(f+n)/(n-f),B=2*f*n/(n-f),
+   tx=-d(k.x,k.eye),ty=-d(k.y,k.eye),tz=-d(k.z,k.eye),fx=fy/asp;
+  return new Float32Array([fx*k.x[0],fy*k.y[0],A*k.z[0],-k.z[0], fx*k.x[1],fy*k.y[1],A*k.z[1],-k.z[1], fx*k.x[2],fy*k.y[2],A*k.z[2],-k.z[2], fx*tx,fy*ty,A*tz+B,-tz]);
+}
+const ease=t=>t<.5?4*t*t*t:1-Math.pow(-2*t+2,3)/2;
+const offset=(p,i)=>{const d=i/parts.length*.35,e=ease(clamp((ex-d)/.65));return p.off.map(v=>v*e)};
+const visible=p=>group==='int'?p.group==='int'||p.group==='wheel':group==='mech'?p.group==='mech'||p.group==='wheel':true;
+let last=0,raf=0;
+function frame(now){
+  raf=requestAnimationFrame(frame);
+  const dt=Math.min((now-last)/1000||0,.05);last=now;
+  ex=clamp(ex+(target>ex?1:target<ex?-1:0)*dt/2.2);if(Math.abs(ex-target)<.02)ex=target;
+  const q=1-Math.exp(-dt*5);
+  if(goal){for(const k of['yaw','pitch','dist'])cam[k]=lerp(cam[k],goal[k],q);cam.t=cam.t.map((v,i)=>lerp(v,goal.t[i],q))}
+  const dpr=Math.min(devicePixelRatio||1,2),W=cv.clientWidth*dpr|0,H=cv.clientHeight*dpr|0;if(cv.width!==W||cv.height!==H){cv.width=W;cv.height=H}
+  gl.viewport(0,0,W,H);gl.clearColor(0,0,0,0);gl.clear(gl.COLOR_BUFFER_BIT|gl.DEPTH_BUFFER_BIT);gl.enable(gl.DEPTH_TEST);gl.enable(gl.BLEND);gl.blendFunc(gl.SRC_ALPHA,gl.ONE_MINUS_SRC_ALPHA);
+  const k=camera();gl.uniformMatrix4fv(U.m,false,matrix(k));gl.uniform3fv(U.eye,k.eye);gl.uniform1f(U.lift,cam.fp?.75:group==='int'?.3:0);
+  if(!group)floor();
+  for(const pass of[0,1]){gl.depthMask(!pass);
+    parts.forEach((p,i)=>{if(!visible(p))return;gl.bindBuffer(gl.ARRAY_BUFFER,p.buf);
+      bind();
+      gl.uniform3fv(U.o,offset(p,i));gl.uniform1f(U.hl,p===sel?1:0);
+      for(const g of p.groups||[{start:0,count:p.d.length/12,tex:-1,glass:p.glass}]){if(!!g.glass!==!!pass)continue;gl.uniform1f(U.al,pass?.3:1);gl.uniform1f(U.useTex,g.tex>=0?1:0);if(g.tex>=0)gl.bindTexture(gl.TEXTURE_2D,textures[g.tex]);gl.drawArrays(gl.TRIANGLES,g.start,g.count)}})}
+  gl.depthMask(true);
+  const tag=$('#tag');tag.style.display='none';
+  if(sel&&visible(sel)){const o=offset(sel,parts.indexOf(sel)),v=sub(sel.center.map((c,j)=>c+o[j]),k.eye),dot=a=>a[0]*v[0]+a[1]*v[1]+a[2]*v[2],z=-dot(k.z);
+    if(z>0){tag.style.display='block';tag.style.left=(dot(k.x)/(z*k.tan*W/H)+1)/2*cv.clientWidth+'px';tag.style.top=(1-dot(k.y)/(z*k.tan))/2*cv.clientHeight+'px'}}
+}
+function pick(px,py){ // ray against every triangle
+  const r=cv.getBoundingClientRect(),k=camera(),a=((px-r.left)/r.width*2-1)*k.tan*r.width/r.height,b=(1-(py-r.top)/r.height*2)*k.tan;
+  const dir=norm([0,1,2].map(j=>k.x[j]*a+k.y[j]*b-k.z[j]));let best=1e9,hit=null,glassT=1e9,glassHit=null;
+  parts.forEach((p,i)=>{if(!visible(p))return;const o=offset(p,i),eye=sub(k.eye,o),d=p.d;
+    for(let n=0;n<d.length;n+=36){const v0=[d[n],d[n+1],d[n+2]],e1=sub([d[n+12],d[n+13],d[n+14]],v0),e2=sub([d[n+24],d[n+25],d[n+26]],v0),h=cross(dir,e2),det=e1[0]*h[0]+e1[1]*h[1]+e1[2]*h[2];
+      if(Math.abs(det)<1e-9)continue;const s=sub(eye,v0),u=(s[0]*h[0]+s[1]*h[1]+s[2]*h[2])/det;if(u<0||u>1)continue;
+      const q=cross(s,e1),v=(dir[0]*q[0]+dir[1]*q[1]+dir[2]*q[2])/det;if(v<0||u+v>1)continue;
+      const t=(e2[0]*q[0]+e2[1]*q[1]+e2[2]*q[2])/det;if(t<=0)continue;
+      if(p.glass){if(t<glassT){glassT=t;glassHit=p}}else if(t<best){best=t;hit=p}}});
+  return glassT<best?glassHit:hit;
+}
+
+/* ---------- viewer UI ---------- */
+function select(p,focus){
+  if(focus)stand();
+  sel=p;const info=$('#info');info.style.display=p?'block':'none';
+  if(p){info.children[0].textContent=p.ar;info.children[1].textContent=p.en;info.children[2].textContent=p.desc;
+    if(focus){const o=p.off.map(v=>v*ex);goal={...cam,dist:Math.max(2.4,p.size*2.8),t:p.center.map((v,j)=>v+o[j])};if(Math.abs(p.off[2])>.5)goal.yaw=Math.sign(p.off[2])*1.15}}
+  document.querySelectorAll('#parts button').forEach(b=>{const on=p&&b.textContent===p.ar;b.classList.toggle('on',!!on);if(on)b.parentNode.scrollTo({left:b.offsetLeft-b.parentNode.clientWidth/2,behavior:'smooth'})});
+}
+const fit=()=>Math.max(1,.9/(innerWidth/innerHeight));
+function stand(){if(cam&&cam.fp){cam={yaw:.75,pitch:.3,dist:8,t:[0,.7,0]};$('#sit').classList.remove('on')}}
+function home(){stand();const boom=target===1;goal={yaw:.75,pitch:boom?.42:.25,dist:(boom?10.5:8.2)*fit(),t:[0,boom?.8:.65,0]}}
+function chips(){const box=$('#parts');box.innerHTML='';box.scrollLeft=0;parts.filter(visible).forEach(p=>{const b=document.createElement('button');b.textContent=p.ar;b.onclick=()=>select(p,true);box.append(b)})}
+function toggles(){$('#boom').textContent=target?'جمّع العربية':'فكّك العربية';$('#inside').classList.toggle('on',group==='int');$('#mech').classList.toggle('on',group==='mech')}
+const M4LINK='<a href="https://sketchfab.com/3d-models/bmw-m4-competition-m-package-5c0a2dafb1ad408d9fc9eeef9aee531b" style="color:inherit">BMW M4 Competition M Package</a> — SRT Performance';
+const linkify=t=>t.replace(/https?:\/\/\S+/g,u=>`<a href="${u}" style="color:inherit">المصدر</a>`);
+const creditOf=c=>'مجسم: '+(c.id==='m4'?M4LINK:linkify(c.credit))+' · <a href="https://creativecommons.org/licenses/by/4.0/" style="color:inherit">CC BY 4.0</a> · معدّل';
+function openCar(c){
+  $('#view').classList.add('on');document.body.style.overflow='hidden';$('#title').textContent='BMW '+c.n;
+  if(!gl){$('#info').style.display='block';$('#info').children[0].textContent='المتصفح ده مش مشغّل الـ 3D (WebGL)';return}
+  car=c;free();parts=[];$('#load').style.display='block';$('#load').textContent='بنحمّل المجسم…';$('#credit').innerHTML=creditOf(c);
+  loadReal(c).then(ok=>{if(ok){$('#load').style.display='none';build();upload();chips()}}).catch(e=>{console.error(e);$('#load').textContent='المجسم ما اتحملش، ارجع وافتحه تاني'});
+  ex=target=0;group=null;select(null);chips();toggles();
+  home();cam={...goal,yaw:2.2,dist:goal.dist*1.5,t:[...goal.t]};last=0;cancelAnimationFrame(raf);raf=requestAnimationFrame(frame);
+}
+$('#back').onclick=()=>{$('#view').classList.remove('on');document.body.style.overflow='';cancelAnimationFrame(raf)};
+$('#boom').onclick=()=>{target=target?0:1;select(null);home();toggles()};
+$('#reset').onclick=()=>{select(null);home()};
+$('#inside').onclick=()=>{group=group==='int'?null:'int';select(null);chips();toggles();
+  if(group){const s=shape(car);goal={yaw:2.55,pitch:.62,dist:4.6*fit(),t:[0,.7,0]}}else home()};
+$('#sit').onclick=()=>{if(cam.fp){home();return}target=0;ex=0;group=null;goal=null;select(null);chips();toggles();
+  const q=(data&&data.seat)||{x:-.42,y:1.14,z:-.34},x=q.x-(car.id==='m4'?0:.18),y=q.y+(car.id==='m4'?0:car.t==='roadster'?.14:.08);
+  cam={fp:[x,y,q.z],fov:1.3,yaw:Math.PI,pitch:.22,dist:1,t:[0,0,0]};$('#sit').classList.add('on')};
+$('#mech').onclick=()=>{group=group==='mech'?null:'mech';select(null);chips();toggles();home();if(group&&!target)goal={...goal,pitch:.55,dist:7*fit()}};
+['#1b4c9e','#e8ebf0','#14161a','#b3202c','#0f6b4f'].forEach((h,i)=>{const b=document.createElement('button');b.className='sw';b.style.background=h;b.setAttribute('aria-label','لون '+(i+1));
+  b.onclick=()=>{paint=hex(h);const id=sel&&sel.en;if(!parts.length)return;free();build();upload();select(parts.find(p=>p.en===id)||null)};$('#colors').append(b)});
+const pts=new Map();let moved=0,pinch=null;
+cv.onpointerdown=e=>{cv.setPointerCapture(e.pointerId);pts.set(e.pointerId,[e.clientX,e.clientY]);if(pts.size===1)moved=0;pinch=null;goal=null};
+function pan(dx,dy){const k=camera(),u=cam.dist*k.tan*2/cv.clientHeight;cam.t=cam.t.map((v,j)=>v-k.x[j]*dx*u+k.y[j]*dy*u)}
+const zoom=f=>cam.fp?cam.fov=clamp(cam.fov*f,.5,1.8):cam.dist=clamp(cam.dist*f,.9,40);
+cv.onpointermove=e=>{const o=pts.get(e.pointerId);if(!o)return;const dx=e.clientX-o[0],dy=e.clientY-o[1];pts.set(e.pointerId,[e.clientX,e.clientY]);moved+=Math.abs(dx)+Math.abs(dy);
+  if(pts.size===1){if(cam.fp){cam.yaw-=dx*.005;cam.pitch=clamp(cam.pitch+dy*.005,-1.2,1.2)}else if(e.buttons&2||e.shiftKey)pan(dx,dy);else{cam.yaw+=dx*.008;cam.pitch=clamp(cam.pitch+dy*.006,-.5,1.45)}}
+  else{const[a,b]=[...pts.values()],d=Math.hypot(a[0]-b[0],a[1]-b[1]),m=[(a[0]+b[0])/2,(a[1]+b[1])/2];if(pinch){zoom(pinch.d/d);if(!cam.fp)pan(m[0]-pinch.m[0],m[1]-pinch.m[1])}pinch={d,m};moved+=20}};
+cv.onpointerup=e=>{pts.delete(e.pointerId);pinch=null;if(!pts.size&&moved<8)select(pick(e.clientX,e.clientY))};
+cv.onpointercancel=e=>{pts.delete(e.pointerId);pinch=null};
+cv.oncontextmenu=e=>e.preventDefault();
+cv.addEventListener('wheel',e=>{e.preventDefault();goal=null;zoom(Math.exp(e.deltaY*.001))},{passive:false});
+</script>
+</body>
+</html>
